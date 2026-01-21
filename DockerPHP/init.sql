@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS quiz (
+    id SERIAL PRIMARY KEY,
+    date DATE DEFAULT CURRENT_DATE,
+    name VARCHAR(100),
+    question1 VARCHAR(255),
+    question2 VARCHAR(255)
+);
